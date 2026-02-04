@@ -8,5 +8,5 @@ SPA веб-приложение на JS React
  - Сортировка по email и balance
 
 ## Запуск
-npm install
-npm run dev
+ - npm install
+ - npm run dev
